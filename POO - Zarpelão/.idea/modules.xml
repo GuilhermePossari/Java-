@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Aula 03 do 07/Aula 03 do 07.iml" filepath="$PROJECT_DIR$/Aula 03 do 07/Aula 03 do 07.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Aula 17 do 07/Aula 17 do 07.iml" filepath="$PROJECT_DIR$/Aula 17 do 07/Aula 17 do 07.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Codigo1/Codigo1.iml" filepath="$PROJECT_DIR$/Codigo1/Codigo1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ExerciciosAula1/ExerciciosAula1.iml" filepath="$PROJECT_DIR$/ExerciciosAula1/ExerciciosAula1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ExerciciosTentativas/ExerciciosTentativas.iml" filepath="$PROJECT_DIR$/ExerciciosTentativas/ExerciciosTentativas.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ListaEx1GuilhermePossari/ListaEx1GuilhermePossari.iml" filepath="$PROJECT_DIR$/ListaEx1GuilhermePossari/ListaEx1GuilhermePossari.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ListaEx2ExtraGuilhermePossari/ListaEx2ExtraGuilhermePossari.iml" filepath="$PROJECT_DIR$/ListaEx2ExtraGuilhermePossari/ListaEx2ExtraGuilhermePossari.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ListaEx2GuilhermePossari/ListaEx2GuilhermePossari.iml" filepath="$PROJECT_DIR$/ListaEx2GuilhermePossari/ListaEx2GuilhermePossari.iml" />
+      <module fileurl="file://$PROJECT_DIR$/MOOC Curso/MOOC Curso.iml" filepath="$PROJECT_DIR$/MOOC Curso/MOOC Curso.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/POO - JAVA.iml" filepath="$PROJECT_DIR$/.idea/POO - JAVA.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Teste/Teste.iml" filepath="$PROJECT_DIR$/Teste/Teste.iml" />
+    </modules>
+  </component>
+</project>

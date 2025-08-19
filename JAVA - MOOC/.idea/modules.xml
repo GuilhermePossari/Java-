@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/JAVA - MOOC.iml" filepath="$PROJECT_DIR$/.idea/JAVA - MOOC.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Parte 1/Parte 1.iml" filepath="$PROJECT_DIR$/Parte 1/Parte 1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Parte 1- 6/Parte 1- 6.iml" filepath="$PROJECT_DIR$/Parte 1- 6/Parte 1- 6.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Parte 2 - 1/Parte 2 - 1.iml" filepath="$PROJECT_DIR$/Parte 2 - 1/Parte 2 - 1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Parte 2- 2/Parte 2- 2.iml" filepath="$PROJECT_DIR$/Parte 2- 2/Parte 2- 2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Parte 2- 3/Parte 2- 3.iml" filepath="$PROJECT_DIR$/Parte 2- 3/Parte 2- 3.iml" />
+      <module fileurl="file://$PROJECT_DIR$/tomas/tomas.iml" filepath="$PROJECT_DIR$/tomas/tomas.iml" />
+    </modules>
+  </component>
+</project>
